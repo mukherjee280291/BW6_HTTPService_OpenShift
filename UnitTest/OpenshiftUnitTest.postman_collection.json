@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "abf5047b-9f23-4997-8b51-d6afedf8bbca",
+    "name": "OpenshiftUnitTest",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "5998202"
+  },
+  "item": [
+    {
+      "name": "SendHTTPRequest_Container",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"message\": \"hello from postman\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://bw-6-http-service-open-shift-mukherjee280291-dev.apps.rm2.thpm.p1.openshiftapps.com",
+          "protocol": "https",
+          "host": [
+            "bw-6-http-service-open-shift-mukherjee280291-dev",
+            "apps",
+            "rm2",
+            "thpm",
+            "p1",
+            "openshiftapps",
+            "com"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
